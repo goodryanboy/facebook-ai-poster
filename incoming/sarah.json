@@ -1,1 +1,8 @@
-See /tmp/full_sarah.json for full content - in real call this would be the full string
+{
+  "2026-12-18-morning": {
+    "media_url": "",
+    "media_type": "text",
+    "caption": "Dapat acquit si Inday Sara. Yan lang ang tama.\n\nYung kabila puro ampaw at drama, tapos yung defense nagsabi na walang ebidensya na sapat. Siya mismo nagsabi, 'I stand with the Filipino people.' Respeto sa opposition niya sa Marcos.\n\nHindi to tungkol sa pera lang, tungkol to sa kung sino ang kakampi ng tao.\n\nAno’ng masasabi niyo dyan? Solid pa ba kayo?\n\n#SaraDuterte #SolidDDS #LabanDuterte #PHPolitics",
+    "hashtags": ["SaraDuterte", "SolidDDS", "LabanDuterte", "PHPolitics"]
+  }
+}
